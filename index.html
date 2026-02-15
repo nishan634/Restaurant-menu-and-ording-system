@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Restaurant Ordering System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">🍽️ Restaurant</div>
+    <ul class="nav-menu">
+      <li><a href="#home" onclick="navigateTo('home')">Home</a></li>
+      <li><a href="#services" onclick="navigateTo('services')">Services</a></li>
+      <li><a href="#about" onclick="navigateTo('about')">About</a></li>
+      <li><a href="#contact" onclick="navigateTo('contact')">Contact</a></li>
+      <li><a href="dashboard.html" class="btn-login">Admin Dashboard</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header>
+  <h1>🍽️ Restaurant Ordering System (Waiter)</h1>
+</header>
+
+<!-- Main Content Sections -->
+<div id="homeSection" class="content-section">
+  <section class="top">
+    <label>Table No:</label>
+    <input type="number" id="tableNo" placeholder="Enter Table No">
+  </section>
+
+<!-- Note: Admin Dashboard is now on a separate dashboard.html file -->
+
+<section class="container">
+
+  <!-- MENU -->
+  <div class="menu">
+    <h2>Menu</h2>
+   <div id="menuList" class="menu-list"></div>
+
+  </div>
+
+  <!-- ORDER -->
+  <div class="order">
+    <h2>Current Order</h2>
+    <div id="orderList"></div>
+    <h3 id="total">Total: Rs. 0</h3>
+    <button onclick="placeOrder()">Place Order</button>
+    <button class="clear" onclick="clearOrder()">Clear Order</button>
+  </div>
+
+</section>
+</div>
+
+<!-- Services Section -->
+<div id="servicesSection" class="content-section hidden">
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>🍴 Dining</h3>
+        <p>Experience fine dining with our diverse menu selection and premium ambiance.</p>
+      </div>
+      <div class="service-card">
+        <h3>📦 Takeaway</h3>
+        <p>Quick and convenient takeaway service for your favorite dishes.</p>
+      </div>
+      <div class="service-card">
+        <h3>🏠 Home Delivery</h3>
+        <p>Hot and fresh meals delivered to your doorstep in no time.</p>
+      </div>
+      <div class="service-card">
+        <h3>🎉 Catering</h3>
+        <p>Professional catering services for all occasions and events.</p>
+      </div>
+      <div class="service-card">
+        <h3>👥 Private Events</h3>
+        <p>Customize your private party and celebration with us.</p>
+      </div>
+      <div class="service-card">
+        <h3>📱 Online Booking</h3>
+        <p>Easy online reservations and order management system.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- About Section -->
+<div id="aboutSection" class="content-section hidden">
+  <section class="about">
+    <h2>About Us</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>Welcome to Our Restaurant</h3>
+        <p>We are a premier restaurant dedicated to serving authentic and delicious cuisine with exceptional service. Our team of expert chefs combines traditional recipes with modern cooking techniques to create unforgettable dining experiences.</p>
+        <h3>Our Mission</h3>
+        <p>To provide our customers with the highest quality food, outstanding service, and a welcoming atmosphere that keeps them coming back for more.</p>
+        <h3>Why Choose Us?</h3>
+        <ul>
+          <li>✓ Fresh and organic ingredients</li>
+          <li>✓ Expert and passionate chefs</li>
+          <li>✓ Exceptional customer service</li>
+          <li>✓ Comfortable and hygienic environment</li>
+          <li>✓ Wide variety of cuisines</li>
+          <li>✓ Competitive pricing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Contact Section -->
+<div id="contactSection" class="content-section hidden">
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>📍 Location</h3>
+        <p>Kathmandu, Nepal</p>
+      </div>
+      <div class="contact-info">
+        <h3>📞 Phone</h3>
+        <p>+977 9869605874</p>
+      </div>
+      <div class="contact-info">
+        <h3>📧 Email</h3>
+        <p>adhikarinishan279@gmail.com</p>
+      </div>
+      <div class="contact-info">
+        <h3>⏰ Hours</h3>
+        <p>Monday - Friday: 11 AM - 11 PM<br>Saturday - Sunday: 10 AM - 12 AM</p>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Send Us a Message</h3>
+      <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

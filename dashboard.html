@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Restaurant Ordering System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">🍽️ Restaurant</div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Back to Home</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="#" onclick="adminLogout()" class="btn-login">Logout</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Admin Check -->
+<div id="adminCheckContainer"></div>
+
+<!-- Dashboard Container -->
+<div id="dashboardContainer" class="dashboard-wrapper hidden">
+  
+  <header class="dashboard-header">
+    <h1>📊 Admin Dashboard</h1>
+    <p class="welcome-msg">Welcome, Admin! Manage your restaurant menu here.</p>
+  </header>
+
+  <div class="dashboard-container">
+    
+    <!-- Add Product Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2>➕ Add New Product</h2>
+      </div>
+      
+      <form class="add-item-form" onsubmit="addMenuItem(event)">
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="itemName">Product Name:</label>
+            <input type="text" id="itemName" placeholder="e.g., Biryani" required>
+          </div>
+          <div class="form-group half">
+            <label for="itemPrice">Price (Rs.):</label>
+            <input type="number" id="itemPrice" placeholder="e.g., 250" min="1" required>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="itemImg">Image URL:</label>
+          <input type="url" id="itemImg" placeholder="https://example.com/image.jpg" required>
+        </div>
+
+        <div class="form-group">
+          <label for="itemCategory">Category:</label>
+          <select id="itemCategory" required>
+            <option value="">Select Category</option>
+            <option value="Food">Food Items</option>
+            <option value="Drinks">Soft Drinks</option>
+            <option value="Tea & Coffee">Tea & Coffee</option>
+            <option value="Beverages">Beverages</option>
+            <option value="Desserts">Desserts</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="itemDescription">Description (Optional):</label>
+          <textarea id="itemDescription" placeholder="Describe the product..." rows="3"></textarea>
+        </div>
+        
+        <button type="submit" class="btn-add-menu">✓ Add Product to Menu</button>
+      </form>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2>📈 Menu Statistics</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3 id="totalItems">0</h3>
+          <p>Total Items</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="customItems">0</h3>
+          <p>Custom Items</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="defaultItems">0</h3>
+          <p>Default Items</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="avgPrice">Rs. 0</h3>
+          <p>Average Price</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Custom Items Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2>📋 Custom Items Added</h2>
+        <button type="button" class="btn-refresh" onclick="updateCustomItemsList()">🔄 Refresh</button>
+      </div>
+
+      <div id="customItems" class="custom-items-list"></div>
+    </section>
+
+    <!-- All Menu Items Section -->
+    <section class="dashboard-section">
+      <div class="section-header">
+        <h2>🍽️ All Menu Items</h2>
+      </div>
+      
+      <div class="items-filter">
+        <input type="text" id="searchItems" placeholder="Search items..." onkeyup="filterMenuItems()">
+        <select id="categoryFilter" aria-label="Filter by category" onchange="filterMenuItems()">
+          <option value="">All Categories</option>
+          <option value="Food">Food Items</option>
+          <option value="Drinks">Soft Drinks</option>
+          <option value="Tea & Coffee">Tea & Coffee</option>
+          <option value="Beverages">Beverages</option>
+          <option value="Desserts">Desserts</option>
+        </select>
+      </div>
+
+      <div id="allMenuList" class="all-menu-list"></div>
+    </section>
+
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>
