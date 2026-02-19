@@ -1,6 +1,6 @@
 // Dashboard-specific functions
-const ADMIN_USERNAME = 'admin';
-const ADMIN_PASSWORD = 'admin';
+const ADMIN_USERNAME = 'admin123';
+const ADMIN_PASSWORD = 'nishan123';
 
 // Check admin authentication on page load
 document.addEventListener('DOMContentLoaded', function() {
@@ -43,7 +43,7 @@ function checkAdminAccess() {
             </div>
             <button type="submit" class="btn-submit">Login to Dashboard</button>
           </form>
-          <p class="login-hint">Demo: username: <strong>admin</strong> | password: <strong>admin</strong></p>
+          <p class="login-hint">Demo: username: <strong>admin123</strong> | password: <strong>nishan123</strong></p>
           <a href="index.html" class="back-link">← Back to Home</a>
         </div>
       </div>

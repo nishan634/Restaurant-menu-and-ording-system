@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Restaurant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">🍽️ Restaurant</div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html" class="btn-login">Admin Dashboard</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="about-header">
+  <h1>🌟 About Us</h1>
+  <p>Discover our story and passion for culinary excellence</p>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="about-content">
+      <h2>Our Story</h2>
+      <p>Founded in 2010, our restaurant has been serving the community with passion and dedication. What started as a small family-run bistro has grown into a beloved dining destination known for excellence and innovation.</p>
+      <p>We believe in using the finest ingredients and traditional cooking methods combined with modern culinary techniques to create unforgettable dining experiences for our guests.</p>
+    </div>
+    <div class="about-image">
+      <div class="image-placeholder">👨‍🍳</div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="mission-section">
+    <div class="mission-card">
+      <h3>🎯 Our Mission</h3>
+      <p>To deliver exceptional food and service that exceeds customer expectations while maintaining sustainable practices and supporting our local community.</p>
+    </div>
+    <div class="mission-card">
+      <h3>🔮 Our Vision</h3>
+      <p>To be the leading restaurant destination, recognized for our commitment to quality, innovation, and creating cherished memories for every guest who walks through our doors.</p>
+    </div>
+    <div class="mission-card">
+      <h3>💎 Our Values</h3>
+      <p>Quality, integrity, hospitality, sustainability, and continuous improvement. These values guide everything we do and define our relationship with our customers and staff.</p>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="stat">
+      <h3>15+</h3>
+      <p>Years of Experience</p>
+    </div>
+    <div class="stat">
+      <h3>50K+</h3>
+      <p>Happy Customers</p>
+    </div>
+    <div class="stat">
+      <h3>100+</h3>
+      <p>Menu Items</p>
+    </div>
+    <div class="stat">
+      <h3>24/7</h3>
+      <p>Service Hours</p>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team-section">
+    <h2>Meet Our Team</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <div class="member-avatar">👨‍💼</div>
+        <h4>Chef Marco</h4>
+        <p>Head Chef</p>
+        <p class="bio">Expert in European cuisine with 20+ years experience</p>
+      </div>
+      <div class="team-member">
+        <div class="member-avatar">👩‍💼</div>
+        <h4>Sarah Johnson</h4>
+        <p>Manager</p>
+        <p class="bio">Passionate about customer service excellence</p>
+      </div>
+      <div class="team-member">
+        <div class="member-avatar">👨‍🍳</div>
+        <h4>David Chen</h4>
+        <p>Sous Chef</p>
+        <p class="bio">Specialist in Asian-fusion dishes</p>
+      </div>
+      <div class="team-member">
+        <div class="member-avatar">👩‍🍳</div>
+        <h4>Emma Wilson</h4>
+        <p>Pastry Chef</p>
+        <p class="bio">Creates amazing desserts that delight our guests</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2026 Restaurant Ordering System. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

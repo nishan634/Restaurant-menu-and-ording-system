@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Services - Restaurant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/service.css') }}">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">🍽️ Restaurant</div>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="service.html" class="active">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="dashboard.html" class="btn-login">Admin Dashboard</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<header class="service-header">
+  <h1>🎯 Our Services</h1>
+  <p>Exceptional dining experiences tailored to your needs</p>
+</header>
+
+<!-- Main Content -->
+<main class="container">
+  <div class="services-grid">
+    <!-- Service Card 1 -->
+    <div class="service-card">
+      <div class="service-icon">🛎️</div>
+      <h3>Dine-In Service</h3>
+      <p>Enjoy our comfortable seating and attentive wait staff. Experience fine dining in a relaxed atmosphere with quality service.</p>
+      <ul class="features">
+        <li>Comfortable seating</li>
+        <li>Complimentary beverages</li>
+        <li>Table reservations</li>
+        <li>Event hosting</li>
+      </ul>
+    </div>
+
+    <!-- Service Card 2 -->
+    <div class="service-card">
+      <div class="service-icon">🚗</div>
+      <h3>Takeout Service</h3>
+      <p>Quick and reliable takeout service. Order ahead and pick up your favorite dishes prepared fresh.</p>
+      <ul class="features">
+        <li>Quick preparation</li>
+        <li>Online ordering</li>
+        <li>Secure packaging</li>
+        <li>Loyalty rewards</li>
+      </ul>
+    </div>
+
+    <!-- Service Card 3 -->
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Delivery Service</h3>
+      <p>We bring the restaurant to your doorstep. Fast and hot delivery to your home or office.</p>
+      <ul class="features">
+        <li>Fast delivery</li>
+        <li>Live tracking</li>
+        <li>Hot & fresh guarantee</li>
+        <li>Easy ordering app</li>
+      </ul>
+    </div>
+
+    <!-- Service Card 4 -->
+    <div class="service-card">
+      <div class="service-icon">🎉</div>
+      <h3>Catering Service</h3>
+      <p>Perfect for events and celebrations. Our professional catering team will make your event memorable.</p>
+      <ul class="features">
+        <li>Custom menus</li>
+        <li>Professional setup</li>
+        <li>Event staffing</li>
+        <li>Flexible quantities</li>
+      </ul>
+    </div>
+
+    <!-- Service Card 5 -->
+    <div class="service-card">
+      <div class="service-icon">📱</div>
+      <h3>Online Ordering</h3>
+      <p>Convenient online platform for ordering. Browse our menu and place orders anytime anywhere.</p>
+      <ul class="features">
+        <li>24/7 access</li>
+        <li>Secure payment</li>
+        <li>Order history</li>
+        <li>Special promotions</li>
+      </ul>
+    </div>
+
+    <!-- Service Card 6 -->
+    <div class="service-card">
+      <div class="service-icon">👨‍🍳</div>
+      <h3>Custom Meal Prep</h3>
+      <p>Personalized meal preparation services. Our chefs craft custom meals according to your preferences.</p>
+      <ul class="features">
+        <li>Dietary accommodations</li>
+        <li>Chef consultation</li>
+        <li>Special ingredients</li>
+        <li>Meal planning</li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2026 Restaurant Ordering System. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

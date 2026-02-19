@@ -1,0 +1,363 @@
+/* ===== Contact Page CSS ===== */
+
+/* General Body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1a472a, #0d2818);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: linear-gradient(90deg, #1a472a, #0d2818);
+  padding: 0;
+  border-bottom: 3px solid #00ff88;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: #00ff88;
+  border-bottom-color: #00ff88;
+}
+
+.btn-login {
+  background: #00ff88;
+  color: #1a472a !important;
+  padding: 8px 20px !important;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background: #00e074;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+
+/* Header */
+.contact-header {
+  background: linear-gradient(135deg, #2d6a47, #1a472a);
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 5px solid #00ff88;
+}
+
+.contact-header h1 {
+  font-size: 48px;
+  margin: 0 0 10px 0;
+  color: #00ff88;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.contact-header p {
+  font-size: 18px;
+  color: #88d9a3;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Contact Wrapper */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  margin: 40px 0;
+}
+
+/* Form Section */
+.contact-form-section {
+  background: rgba(0, 255, 136, 0.05);
+  border: 2px solid #00ff88;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.1);
+}
+
+.contact-form-section h2 {
+  font-size: 28px;
+  color: #00ff88;
+  margin-top: 0;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #00ff88;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #00ff88;
+  border-radius: 6px;
+  background: rgba(0, 255, 136, 0.1);
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  background: rgba(0, 255, 136, 0.2);
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #66a878;
+}
+
+.form-group select option {
+  background: #0d2818;
+  color: #fff;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #00ff88, #00dd6f);
+  border: none;
+  border-radius: 6px;
+  color: #1a472a;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.3);
+}
+
+/* Contact Info Section */
+.contact-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-info-section h2 {
+  font-size: 28px;
+  color: #00ff88;
+  margin-top: 0;
+}
+
+.info-card {
+  background: rgba(0, 255, 136, 0.05);
+  border-left: 5px solid #00ff88;
+  border-radius: 6px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  background: rgba(0, 255, 136, 0.1);
+  transform: translateX(8px);
+}
+
+.info-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.info-card h3 {
+  color: #00ff88;
+  font-size: 18px;
+  margin: 0 0 10px 0;
+}
+
+.info-card p {
+  color: #88d9a3;
+  margin: 5px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Social Media */
+.social-media {
+  background: rgba(0, 255, 136, 0.05);
+  border: 2px solid #00ff88;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+}
+
+.social-media h3 {
+  color: #00ff88;
+  margin-top: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.social-btn {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #00ff88;
+  color: #1a472a;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background: #00dd6f;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 255, 136, 0.3);
+}
+
+/* Map Section */
+.map-section {
+  margin: 60px 0;
+  text-align: center;
+}
+
+.map-section h2 {
+  font-size: 32px;
+  color: #00ff88;
+  margin-bottom: 30px;
+}
+
+.map-placeholder {
+  background: linear-gradient(135deg, rgba(0, 255, 136, 0.1), rgba(0, 200, 100, 0.05));
+  border: 3px dashed #00ff88;
+  border-radius: 12px;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.map-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.map-placeholder p {
+  color: #88d9a3;
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* Footer */
+.footer {
+  background: #0a1f15;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid #00ff88;
+  color: #66a878;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-header h1 {
+    font-size: 32px;
+  }
+
+  .stats-section {
+    grid-template-columns: 1fr;
+  }
+
+  .social-links {
+    flex-direction: column;
+  }
+
+  .social-btn {
+    width: 100%;
+  }
+
+  .container {
+    padding: 30px 20px;
+  }
+}

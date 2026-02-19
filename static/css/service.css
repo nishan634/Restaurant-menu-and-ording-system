@@ -1,0 +1,220 @@
+/* ===== Service Page CSS ===== */
+
+/* General Body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0f3460, #16213e);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+.navbar {
+  background: linear-gradient(90deg, #0f3460, #16213e);
+  padding: 0;
+  border-bottom: 3px solid #00d4ff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  padding: 10px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: #00d4ff;
+  border-bottom-color: #00d4ff;
+}
+
+.btn-login {
+  background: #00d4ff;
+  color: #0f3460 !important;
+  padding: 8px 20px !important;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.btn-login:hover {
+  background: #00b3d4;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+
+/* Header */
+.service-header {
+  background: linear-gradient(135deg, #1a4d6d, #0f3460);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 5px solid #00d4ff;
+}
+
+.service-header h1 {
+  font-size: 48px;
+  margin: 0 0 10px 0;
+  color: #00d4ff;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.service-header p {
+  font-size: 18px;
+  color: #b0c4de;
+  margin: 0;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin: 40px 0;
+}
+
+/* Service Card */
+.service-card {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 100, 200, 0.1));
+  border: 2px solid #00d4ff;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.2);
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.4);
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 100, 200, 0.2));
+}
+
+.service-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.service-card h3 {
+  font-size: 24px;
+  color: #00d4ff;
+  margin: 15px 0;
+}
+
+.service-card p {
+  color: #b0c4de;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+  text-align: left;
+}
+
+.features li {
+  color: #89afd9;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+  font-size: 13px;
+}
+
+.features li:before {
+  content: "✓ ";
+  color: #00d4ff;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.features li:last-child {
+  border-bottom: none;
+}
+
+/* Footer */
+.footer {
+  background: #0f2749;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid #00d4ff;
+  color: #89afd9;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .service-header h1 {
+    font-size: 32px;
+  }
+
+  .service-header p {
+    font-size: 14px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .container {
+    padding: 30px 20px;
+  }
+}

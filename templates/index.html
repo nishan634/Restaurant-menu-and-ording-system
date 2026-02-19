@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Restaurant Ordering System</title>
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
@@ -13,9 +13,6 @@
     <div class="logo">🍽️ Restaurant</div>
     <ul class="nav-menu">
       <li><a href="#home" onclick="navigateTo('home')">Home</a></li>
-      <li><a href="#services" onclick="navigateTo('services')">Services</a></li>
-      <li><a href="#about" onclick="navigateTo('about')">About</a></li>
-      <li><a href="#contact" onclick="navigateTo('contact')">Contact</a></li>
       <li><a href="dashboard.html" class="btn-login">Admin Dashboard</a></li>
     </ul>
     <div class="hamburger" onclick="toggleMenu()">
@@ -28,7 +25,7 @@
 
 <!-- Header -->
 <header>
-  <h1>🍽️ Restaurant Ordering System (Waiter)</h1>
+  <h1>🍽️ Restaurant Ordering System </h1>
 </header>
 
 <!-- Main Content Sections -->
@@ -78,11 +75,7 @@
         <p>Quick and convenient takeaway service for your favorite dishes.</p>
       </div>
       <div class="service-card">
-        <h3>🏠 Home Delivery</h3>
-        <p>Hot and fresh meals delivered to your doorstep in no time.</p>
-      </div>
-      <div class="service-card">
-        <h3>🎉 Catering</h3>
+        <h3> Catering</h3>
         <p>Professional catering services for all occasions and events.</p>
       </div>
       <div class="service-card">
@@ -104,7 +97,8 @@
     <div class="about-content">
       <div class="about-text">
         <h3>Welcome to Our Restaurant</h3>
-        <p>We are a premier restaurant dedicated to serving authentic and delicious cuisine with exceptional service. Our team of expert chefs combines traditional recipes with modern cooking techniques to create unforgettable dining experiences.</p>
+        <p>We are a premier restaurant dedicated to serving authentic and delicious cuisine with exceptional service. Our team of expert 
+          chefs combines traditional recipes with modern cooking techniques to create unforgettable dining experiences.</p>
         <h3>Our Mission</h3>
         <p>To provide our customers with the highest quality food, outstanding service, and a welcoming atmosphere that keeps them coming back for more.</p>
         <h3>Why Choose Us?</h3>
@@ -155,6 +149,6 @@
   </section>
 </div>
 
-<script src="js/script.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
 </html>
